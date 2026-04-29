@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <title>Innovación Deportiva</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        h2 {
+            font-weight: 800;
+            color: #000;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .jumbotron {
+            background-color: #fbbd8a; 
+            color: white;
+            padding: 80px 25px;
+            text-align: center;
+            margin-bottom: 0;
+            border-radius: 0;
+        }
+
+        .acerca-section {
+            padding: 60px 50px;
+            background-color: rgb(243, 215, 173);
+        }
+
+        .bg-gray-custom {
+             background-color: rgb(248, 207, 144);
+             padding: 60px 50px;
+        }
+
+        .valor-item h4 {
+            font-weight: bold;
+            color: #000;
+        }
+
+        .productos-section {
+            padding: 60px 20px;
+            background-color: rgb(243, 215, 173);
+        }
+
+        .producto-item {
+            margin-bottom: 30px;
+        }
+
+        .producto-item img {
+            max-width: 150px; 
+            height: auto;
+            margin-bottom: 15px;
+        }
+
+        .producto-item h4 {
+            font-weight: bold;
+            color: #222;
+            text-transform: uppercase;
+        }
+
+        .producto-item p {
+            color: #444;
+            font-style: italic;
+        }
+
+        .tiendas-section {
+           background-color: rgb(248, 207, 144);
+            padding: 60px 20px;
+        }
+
+        .tienda-item img {
+            width: 100%;
+            max-width: 300px;
+            height: 180px;
+            object-fit: cover;
+            border: 2px solid #888;
+            margin-bottom: 10px;
+        }
+
+        .tienda-item h5 {
+            font-weight: 900;
+            color: #000;
+            font-size: 1.3rem;
+        }
+
+        .tienda-item p {
+            font-size: 1.05rem;
+            color: #111;
+            font-weight: 500;
+        }
+
+        .equipo-section {
+            padding: 60px 20px;
+            background-color: white;
+        }
+
+        .equipo-item img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        .equipo-item .descripcion {
+            font-size: 0.95rem;
+            color: #000;
+            font-weight: 500;
+            margin-bottom: 10px;
+            min-height: 60px;
+            line-height: 1.4;
+        }
+
+        .equipo-item h5 {
+            font-weight: 900;
+            color: #000;
+            margin-bottom: 2px;
+        }
+
+        .equipo-item .cargo {
+            color: #c45a00;
+            font-weight: 800;
+            font-size: 0.95rem;
+            text-transform: uppercase;
+        }
+
+        footer {
+            background-color: rgb(251, 211, 151);
+            color: white; 
+            padding: 30px 0; 
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="jumbotron">
+        <h1>Innovación Deportiva</h1>
+        <p>Todo en artículos y marcas reconocidas</p>
+        <form class="form-inline justify-content-center mt-4">
+            <input type="email" class="form-control mr-2" size="50" placeholder="Dirección de Correo">
+            <button type="button" class="btn btn-outline-light">Suscribirse</button>
+        </form>
+    </div>
+
+    <section class="acerca-section container-fluid">
+        <div class="row align-items-center">
+            <div class="col-sm-8">
+                <h2>Acerca de nuestra compañía</h2>
+                <p><strong>Somos una empresa que ofrece lo mejor en ropa, calzado y equipo para todos los deportes con la más alta calidad y de las marcas más reconocidas.</strong></p>
+                <p>Fabricamos, importamos y exportamos todo tipo de artículos deportivos y textil deportiva para las diferentes áreas del deporte. Nuestra experiencia en el deporte le garantiza obtener lo mejor en cada artículo.</p>
+
+                <!-- BOTÓN CORREGIDO -->
+                <a href="secundaria.index.html" class="btn btn-outline-secondary">
+                    Más información
+                </a>
+
+            </div>
+            <div class="col-sm-4 text-center">
+                <img src="imagenes/acerca_de.png" alt="Kayaking" class="img-fluid">
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-gray-custom container-fluid">
+        <div class="row align-items-center">
+            <div class="col-sm-4 text-center">
+                <img src="imagenes/valores.png" alt="Valores" class="img-fluid shadow">
+            </div>
+            <div class="col-sm-8 valor-item">
+                <h3>Nuestros Valores</h3>
+                <div class="mt-4">
+                    <h4>MISIÓN</h4>
+                    <p>Satisfacer las necesidades de nuestros clientes, creando y comercializando artículos de buena calidad.</p>
+                </div>
+                <div class="mt-4">
+                    <h4>VISIÓN</h4>
+                    <p>Ser una empresa líder en la venta de productos a nivel nacional e internacional, ofreciendo mercadería deportiva de alta calidad y de las mejores marcas.</p>
+                </div>
+                <div class="mt-4">
+                    <h4>VALORES</h4>
+                    <p>Compromiso, Honestidad, Innovación y Respeto</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="productos-section container-fluid text-center">
+        <h2>NUESTROS PRODUCTOS</h2>
+        <h4 style="font-weight: bold; color: #444;">Lo que ofrecemos</h4>
+        <br><br>
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-4 producto-item">
+                    <img src="imagenes/imagen1.png" alt="Calzado">
+                    <h4>CALZADO</h4>
+                    <p>Lo mejor en calzado deportivo</p>
+                </div>
+                <div class="col-sm-4 producto-item">
+                    <img src="imagenes/imagen2.png" alt="Ropa">
+                    <h4>ROPA</h4>
+                    <p>Gran variedad de ropa deportiva</p>
+                </div>
+                <div class="col-sm-4 producto-item">
+                    <img src="imagenes/imagen3.png" alt="Balones">
+                    <h4>BALONES</h4>
+                    <p>Muchos diseños y colores</p>
+                </div>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-sm-4 producto-item">
+                    <img src="imagenes/imagen4.png" alt="Uniformes">
+                    <h4>UNIFORMES</h4>
+                    <p>Elige el color y estilo preferido</p>
+                </div>
+                <div class="col-sm-4 producto-item">
+                    <img src="imagenes/imagen5.png" alt="Accesorios">
+                    <h4>ACCESORIOS</h4>
+                    <p>Selecciona tu accesorio deportivo favorito</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="tiendas-section container-fluid text-center">
+        <h2>Tiendas</h2>
+        <p><strong>Nuestras sucursales</strong></p>
+        <br>
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-4 tienda-item">
+                    <img src="imagenes/tienda_a.jpg">
+                    <h5>Tienda A</h5>
+                    <p>Calzado deportivo</p>
+                </div>
+                <div class="col-sm-4 tienda-item">
+                    <img src="imagenes/tienda_b.jpg">
+                    <h5>Tienda B</h5>
+                    <p>Accesorios acuáticos y aventura</p>
+                </div>
+                <div class="col-sm-4 tienda-item">
+                    <img src="imagenes/tienda_c.jpg">
+                    <h5>Tienda C</h5>
+                    <p>Material de montaña</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center">
+        <div class="container">
+            <p style="margin-bottom: 0; font-weight: 600; font-size: 1.1rem;">
+                © Jennifer Fabiola González Leiva - Todos los derechos reservados
+            </p>
+            <small style="opacity: 0.8;">Innovación Deportiva | El Salvador</small>
+        </div>
+    </footer>
+
+</body>
+</html>
